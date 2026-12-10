@@ -54,7 +54,7 @@
     "documentation": "14.0.3",
     "nx": "24.1.1",
     "oxfmt": "0.81.0",
-    "oxlint": "1.96.0",
+    "oxlint": "1.97.0",
     "rimraf": "6.1.4",
     "tsdown": "0.23.8",
     "typedoc": "0.28.20",
