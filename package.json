@@ -55,7 +55,7 @@
     "nx": "24.2.1",
     "oxfmt": "0.85.0",
     "oxlint": "1.100.0",
-    "rimraf": "6.1.6",
+    "rimraf": "6.1.7",
     "tsdown": "0.23.13",
     "typedoc": "0.28.20",
     "typescript": "npm:@typescript/typescript6@6.0.3",
